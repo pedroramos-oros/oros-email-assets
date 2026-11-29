@@ -67,6 +67,20 @@ const SPK=(c,x,y,s)=>`<svg class="sp" style="left:${x}px;top:${y}px" width="${s}
   await put(d,'matteo-cut.png',160,392,10,3);
   await put(d,await polvoURL('',''),170,420,170,-4);
  }
+ if(K==='vote'){
+  const urn=`<svg class="abs" style="left:372px;top:28px" width="220" height="262" viewBox="0 0 220 262">
+   <g transform="rotate(-8 110 60)"><rect x="52" y="6" width="116" height="128" rx="12" fill="#fff" stroke="#0D0C08" stroke-width="5"/>
+    <rect x="70" y="26" width="26" height="26" rx="6" fill="#fff" stroke="#0D0C08" stroke-width="4"/><path d="M75 40 L82 47 L94 30" fill="none" stroke="#E89E00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M106 39 H150" stroke="#0D0C08" stroke-width="6" stroke-linecap="round"/>
+    <rect x="70" y="66" width="26" height="26" rx="6" fill="#fff" stroke="#0D0C08" stroke-width="4"/><path d="M106 79 H140" stroke="#0D0C08" stroke-width="6" stroke-linecap="round" opacity=".35"/></g>
+   <rect x="14" y="128" width="196" height="128" rx="14" fill="#0D0C08"/>
+   <rect x="8" y="120" width="196" height="128" rx="14" fill="#FFD27F" stroke="#0D0C08" stroke-width="5"/>
+   <rect x="46" y="112" width="120" height="16" rx="8" fill="#0D0C08"/>
+   <text x="106" y="200" text-anchor="middle" font-family="JB" font-weight="800" font-size="34" letter-spacing="-1.5" fill="#0D0C08">VOTE</text>
+  </svg>`;
+  d=mk(`<div class="grid" style="--gl:rgba(255,255,255,.35)"></div><div class="chip" style="left:24px;top:24px;background:#0D0C08">● enquete da semana</div><div class="tag" style="left:26px;top:70px;--ts:54px">VOTAÇÃO</div><div class="abs" style="left:26px;top:162px;background:#fff;border:2.5px solid #0D0C08;border-radius:10px;box-shadow:4px 5px 0 #0D0C08;padding:9px 16px 11px;font:800 20px/1.1 JB;letter-spacing:-0.04em;color:#0D0C08;transform:rotate(1.5deg)">você escolhe o<br><span style="color:#946200">tema da live</span></div>${urn}${SPK('#fff',330,56,30)}${SPK('#0D0C08',300,240,24)}${SPK('#fff',560,20,22)}`,'height:300px;background:#E89E00');
+  await put(d,await polvoURL('',''),120,300,196,-8);
+ }
  await document.fonts.ready;document.body.dataset.ready='1';
 })();
 </script></body></html>
