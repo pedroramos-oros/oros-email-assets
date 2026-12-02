@@ -45,3 +45,7 @@ As ilustrações da newsletter foram comprimidas para PNG de paleta (48 a 64 cor
 ### Fechamento: tudo leve
 
 Todos os arquivos `*-leve.*` são os que entram nos e-mails: `header-leve.png` (logo, 6 KB), `strip-leve.png` (faixa de data, 4 KB), `hero-e-hoje-leve.png`, `hero-falta-1h-leve.png` e `hero-ao-vivo-leve.png` (topos de live, ~78 KB cada, 900 px, 80 cores) e `foto-modelo-leve.jpg` (foto-modelo da newsletter, 72 KB; a original tinha 2,4 MB). O `gerador/quant.py` agora preserva 3 níveis de transparência parcial (bordas suaves). Regra para fotos reais: JPEG com 900 px de largura e qualidade 55 a 60. Os arquivos sem `-leve` são só histórico.
+
+## Boas-vindas leves (`boas-vindas/*-v4-leve.gif`)
+
+Os 3 GIFs do e-mail de boas-vindas (`oros-mobile-passo{1,2,3}-v4-leve.gif`) entram no lugar dos v3 (600x750, ~1,3 MB somados). São gerados a partir dos v3 por `gerador/boas-vindas-leve.py` (Pillow, macOS; `python3 -I gerador/boas-vindas-leve.py`): 480 px de largura, metade dos quadros de transição (o tempo total não muda) e paleta única de 48 cores, sem dithering. Somam cerca de 375 KB. No passo 3, o botão "Entrar na comunidade" foi redesenhado maior (426x90 contra 376x60), verde forte do começo ao fim, com o toque em anel sobre a seta para não cobrir o texto. Use sempre as versões `-v4-leve` no e-mail.
